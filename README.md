@@ -4,9 +4,7 @@
 
 <p align="center">
   <a href="mailto:matinwazirahmad@gmail.com"><img src="https://img.shields.io/badge/Email-0E3338?style=for-the-badge&logo=gmail&logoColor=91DA73" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0E3338?style=for-the-badge&logo=linkedin&logoColor=91DA73" alt="LinkedIn" /></a>
-  <a href="https://scholar.google.com/citations?user=YOUR-SCHOLAR-ID"><img src="https://img.shields.io/badge/Scholar-0E3338?style=for-the-badge&logo=googlescholar&logoColor=91DA73" alt="Google Scholar" /></a>
-  <a href="https://orcid.org/YOUR-ORCID"><img src="https://img.shields.io/badge/ORCID-0E3338?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
+  <a href="https://www.linkedin.com/in/wazir-ahmad-matin-52787a232"><img src="https://img.shields.io/badge/LinkedIn-0E3338?style=for-the-badge&logo=linkedin&logoColor=91DA73" alt="LinkedIn" /></a>
 </p>
 
 <br />
@@ -34,7 +32,7 @@ My current work applies **CLIP (ViT-B/32)** embeddings and **Prototypical Networ
 ## Publications
 
 > **A Noise-Augmented Semi-Supervised Few-Shot Framework for Underwater Seagrass Classification**<br />
-> M. W. Ahmad, *et al.* — FMLDS 2026, Kobe, Japan · [slides](./fmlds2026/presentation/FMLDS2026_Seagrass_Presentation.pptx) · [methodology video](./fmlds2026/video/Seagrass_Methodology_Video.mp4)
+> M. W. Ahmad, *et al.* — FMLDS 2026, Kobe, Japan · 🏆 **Best Student Award** · [slides](./fmlds2026/presentation/FMLDS2026_Seagrass_Presentation.pptx) · [methodology video](./fmlds2026/video/Seagrass_Methodology_Video.mp4)
 
 > **One-Step HALT with Dissimilarity for Few-Shot Seagrass Classification**<br />
 > M. W. Ahmad, *et al.* — manuscript under revision · [code](https://github.com/WazirAhmadMatin/One-Step-HALT-with-Dissimilarity)
